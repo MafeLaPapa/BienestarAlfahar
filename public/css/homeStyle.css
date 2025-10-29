@@ -1,0 +1,274 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container__grid{
+    grid-template: 150px 1fr / 300px 1fr;
+    display: grid;
+}
+
+/*Header*/
+
+.header{
+    width: 100%;
+    height: 150px;
+    background-color: rgba(20, 34, 111);
+    box-shadow: 0px 1px 25px rgba(0, 0, 0, .6);
+    display: flex;
+    position: relative;
+    z-index: 10;
+    grid-row: 1 / 2;
+    grid-column: 1 / 3;
+}
+
+.container1__header{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    position: relative;
+    height: 100%;
+}
+
+.container2__header{
+    height: 100%;
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+
+.container3__header{
+    padding-right: 50px;
+    align-items: center;
+    display: flex;
+    height: 100%;
+}
+
+.img__header img{
+    height: 110px;
+    width: 180px;
+    object-fit: cover;
+    margin: 20px;
+}
+
+.title__header h2{
+    color: rgba(255, 255, 255);
+}
+
+/*Contenedor Inicio de sesion*/
+
+.container__login{
+    width: 100%;
+    display: flex;
+    box-sizing: border-box;
+    min-height: 100%;
+}
+
+.grid__login{
+    display: grid;
+    grid-template: 100% / 45% 55%;
+    width: 100%;
+}
+
+.login{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.form__login{
+    background-color: rgba(255, 255, 255);
+    border-radius: 5px;
+    height: 380px;
+    padding: 40px;
+}
+
+/*Titulo de formulario*/
+
+.title__form{
+    height: 5px;
+    text-align: center;
+    color: rgba(255, 255, 255);
+}
+
+.title__form h2{
+    font-size: 30px;
+}
+
+/*Fomulario del Inicio de sesion*/
+
+.login__label{
+    text-align: center;
+}
+
+.login__input {
+    height: 30px;
+    width: 300px;
+    appearance: none;
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0);
+    padding: 5px 0;
+    font-size: 16px;
+    outline: none;
+    background-color: rgba(255, 255, 255);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login__input:focus {
+    border-bottom: 2px solid rgba(20, 34, 111);
+}
+
+input:-webkit-autofill {
+    background-color: rgba(255, 255, 255) !important;
+    -webkit-box-shadow: 0 0 0 30px rgba(255, 255, 255) inset !important;
+    -webkit-text-fill-color: #000 !important;
+}
+
+input:-moz-autofill {
+    background-color: rgba(255, 255, 255) !important;
+    -moz-box-shadow: 0 0 0 30px rgba(255, 255, 255) inset !important;
+    -moz-text-fill-color: #000 !important;
+}
+
+/*Boton*/
+
+.btn__link__login, .forget__password a{
+    text-decoration: none;
+}
+
+.container__btn__send{
+    display: grid;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+button{
+    width: 150px;
+    height: 40px;
+    background-color: rgba(224, 99, 14);
+    appearance: none;
+    border: none;
+    color: rgba(255, 255, 255);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .2s ease-out;
+}
+
+button:hover{
+    background-color: rgb(204, 96, 24);
+}
+
+/*Recuerdame*/
+
+.remember{
+    margin: 0px 50px 30px 0px;
+}
+
+.remember__checkbox{
+    cursor: pointer;
+}
+
+/*Recuperar contraseña*/
+
+.forget__password{
+    display: flex;
+    justify-content: left;
+    font-size: 15px;
+}
+
+/*Imagen del Hotel*/
+
+.img__login{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+/*Mensajes de error*/
+
+.container__errors{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.error__message{
+    z-index: 50;
+    background-color: rgb(204, 96, 24);
+    width: 99.5%;
+    height: 50px;
+    color: rgba(255, 255, 255);
+    display: grid;
+    border-radius: 5px;
+    margin: 5px
+}
+
+.error__message p{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.error__none{
+    display: none;
+}
+
+/* forgot password */
+
+.title{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 160px;
+}
+
+.title h2{
+    background-color: rgba(20, 34, 111);
+    color: rgba(255, 255, 255);
+    border-radius: 5px;
+    padding: 25px 30px;
+    line-height: 1px;
+}
+
+.container__forgot{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.form__forgot{
+    width: 500px;
+    height: 250px;
+    background-color: rgba(20, 34, 111);
+    display: grid;
+    justify-content: center;
+    padding-top: 50px;
+    border-radius: 5px;
+}
+
+.form{
+    width: 400px;
+    height: 200px;
+    background-color: rgba(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 10px;
+    border-radius: 5px;
+}
+
+.form__reset{
+    width: 500px;
+    display: grid;
+    justify-content: center;
+    padding-top: 50px;
+    border-radius: 5px;
+}

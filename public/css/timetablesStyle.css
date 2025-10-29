@@ -1,0 +1,445 @@
+/*Horarios*/
+.container__title__timetables{
+    display: flex;
+    justify-content: center;
+}
+
+.title__timetables{
+    background-color: rgba(20, 34, 111);
+    color: rgba(255, 255, 255);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/*Barra de busqueda*/
+
+.search__dates{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+    margin-top: 40px;
+}
+
+.bar__white{
+    background-color: rgba(255, 255, 255);
+    width: 40%;
+    height: 35px;
+    border-radius: 15px;
+    position: relative;
+    display: flex;
+}
+
+.search__bar{
+    position: relative;
+    border: none;
+    appearance: none;
+    outline-style: none;
+    width: 75%;
+    left: 20px;
+}
+
+.search{
+    height: 25px;
+    width: 25px;
+    padding: 5px;
+    position: relative;
+    left: 80px;
+    appearance: none;
+    border: none;
+    background-color: rgba(255, 255, 255);
+    cursor: pointer;
+}
+
+/*dias de la semana*/
+
+.container__week{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.container__days {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.container__day {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255);
+    cursor: pointer;
+    transition: background-color 0.3s;
+    background-color: rgba(20, 34, 111);
+    border-radius: 5px;
+    color: rgba(255, 255, 255);
+}
+
+.container__day:hover {
+    background-color: rgb(13, 23, 75);
+}
+
+.container__screen {
+    width: 50%;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255);
+    text-align: center; 
+    background-color: rgba(20, 34, 111);
+    border-radius: 5px;
+    color: rgba(0, 0 ,0);
+    justify-content: center;
+    display: flex;
+}
+
+.container2__screen{
+    width: 80%;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255);
+    text-align: center;
+    background-color: rgba(217, 217, 217);
+    border-radius: 5px;
+    color: rgba(0, 0 ,0);
+    font-size: 18px;
+}
+
+#container__screen_text {
+    text-align: center;
+}
+
+.btn__edit__timetables{
+    display: flex;
+    margin: 20px;
+}
+
+.btn__edit__timetables button{
+    background-color: rgba(224, 99, 14);
+    color: rgba(255, 255, 255);
+    border: none;
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .2s ease-out;
+}
+
+.btn__edit__timetables button:hover{
+    background-color: rgb(204, 96, 24);
+}
+
+.btn__edit__a{
+    text-decoration: none;
+    color: rgba(255, 255, 255);
+}
+
+/*Horas disponibles*/
+
+.container__hours{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.container__title__center{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.container__btn__hours{
+    padding: 30px 0px;
+    width: 100%;
+}
+
+.title__btn__hours{
+    font-size: 18px;
+    background-color: rgba(224, 99, 18);
+    color: rgba(255, 255, 255);
+    width: 200px;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 5px;
+}
+
+.date__hours {
+    appearance: none; 
+    border: none; 
+    border-bottom: 1px solid rgba(0, 0 ,0); 
+    padding: 5px 0; 
+    font-size: 16px;
+    outline: none;
+    background-color: rgba(217, 217, 217);
+    position: relative;
+    left: 10px;
+}
+
+.date__hours:focus {
+    border-bottom: 2px solid rgba(0, 0 ,0); 
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: invert(0%);
+}
+
+.search__hours {
+    background-color: rgba(217, 217, 217);
+    background-size: contain; 
+    border: none; 
+    width: 40px; 
+    height: 40px; 
+    cursor: pointer; 
+    margin-left: 10px; 
+    top: 10px;
+    left: 10px;
+    position: relative;
+}
+
+.search__hours:focus {
+    outline: none; 
+}
+
+/*Horas*/
+
+.container__show__hours{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container__hours__center{
+    display: flex;
+    justify-content: center;
+}
+
+.show__hours{
+    display: grid;
+    width: 80%;
+    grid-template: 30px / 1fr 1fr;
+    justify-content: space-between;
+    background-color: rgba(20, 34, 111);
+    color: rgba(255, 255, 255);
+    line-height: 1px;
+    padding: 0px 40px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.hour{
+    text-align: left;
+}
+
+.state{
+    text-align: right;
+    border-left: 2px solid rgba(255, 255, 255);
+    height: 20px;
+    margin: 5px 0px;
+    box-sizing: border-box;
+}
+
+.state p{
+    position: relative;
+    bottom: 5px;
+}
+
+/*Agregar horario*/
+
+.new__form{
+    width: 100%;
+    display: grid;
+    grid-template: 1fr / 1fr;
+    justify-content: center;
+    text-align: center;
+}
+
+.title{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+.title h2{
+    background-color: rgba(20, 34, 111);
+    color: rgba(255, 255, 255);
+    border-radius: 5px;
+    padding: 25px 30px;
+    line-height: 1px;
+}
+
+.form{
+    display: grid;
+    width: 100%;
+    align-items: center;
+}
+
+.form form{
+    display: grid;
+    justify-content: center;
+    width: 100%;
+}
+
+.day__form{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-around;
+    width: 80vh;
+}
+
+.time__form{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.field__form{
+    display: grid;
+    margin-bottom: 70px;
+}
+
+.user__input{
+    height: 30px;
+    width: 300px;
+    appearance: none;
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0);
+    padding: 5px 0;
+    font-size: 16px;
+    outline: none;
+    background-color: rgba(217, 217, 217);
+    text-align: center;
+}
+
+.field__form textarea:focus {
+    border-bottom: 2px solid rgba(20, 34, 111);
+}
+
+.field__form input:focus {
+    border-bottom: 2px solid rgba(20, 34, 111);
+}
+
+/*Boton de enviar*/
+
+.btn__new{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 5px 50px;
+    box-sizing: border-box;
+}
+
+.btn__new button{
+    background-color: rgba(224, 99, 14);
+    height: 40px;
+    width: 100px;
+    appearance: none;
+    border: none;
+    color: rgba(255, 255, 255);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .2s ease-out;
+}
+
+.btn__new button:hover {
+    background-color: rgb(204, 96, 24);
+}
+
+/* Quitar flechas de inputs tipo número */
+
+.field__form input[type="number"]::-webkit-inner-spin-button, 
+.field__form input[type="number"]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+
+/*Evita que el fondo del campo cambie de color al elegir algo ya antes escrito*/
+
+input:-webkit-autofill {
+    background-color: rgba(217, 217, 217) !important;
+    -webkit-box-shadow: 0 0 0 30px rgba(217, 217, 217) inset !important;
+    -webkit-text-fill-color: #000 !important;
+}
+
+input:-moz-autofill {
+    background-color: rgba(217, 217, 217) !important;
+    -moz-box-shadow: 0 0 0 30px rgba(217, 217, 217) inset !important;
+    -moz-text-fill-color: #000 !important;
+}
+
+/*citas del masajista*/
+
+.row__list{
+    display: grid;
+    width: 85%;
+    box-sizing: border-box;
+    margin: 15px 7.5%;
+}
+
+.rows__container{
+    display: grid;
+    grid-template: 1fr / 1fr;
+    border: 1px solid rgba(20, 34, 111);
+    margin: 5px 0px;
+    border-radius: 10px;
+    height: 30px;
+    text-align: left;
+}
+
+.link__info__list{
+    display: grid;
+    width: 100%;
+    grid-template: 1fr / 1fr;
+}
+
+.link__list{
+    appearance: none;
+    text-decoration: none;
+    color: rgba(0, 0, 0);
+    display: grid;
+    justify-content: center;
+    grid-template: 1fr / 1fr 1fr 1fr;
+    width: 100%;
+}
+
+.item__name{
+    line-height: 1px;
+    height: 30px;
+    padding-left: 15px;
+    text-align: center;
+}
+
+.item{
+    line-height: 1px;
+    border-left: 1px solid rgba(20, 34, 111);
+    height: 30px;
+    padding-left: 15px;
+    text-align: center;
+}
+
+/* Paginación */
+
+.pagination{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    font-size: 20px;
+    color: rgba(20, 34, 111);
+ }
+
+ .pagination a {
+    text-decoration: none;
+    color: rgba(224, 99, 14);
+}
